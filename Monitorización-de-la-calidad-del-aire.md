@@ -10,6 +10,7 @@ La función principal de este modulo es la de mantener en todo momento controlad
 * CO
 * CO2
 * Partículas en suspensión
+* Alcohol, Benzeno, NOx, NH3
 
 ## Desarrollo
 
