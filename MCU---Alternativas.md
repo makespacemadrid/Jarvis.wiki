@@ -1,8 +1,9 @@
 Comparativa de hardware:
+
 **(Rellenar y completar)**
 
 
-**Placa** : Intel Edison
+**Placa** : Intel Edison:
  Tenemos varias por el espacio, si en algún sitio sirven bien se podrían poner en uso.
 
  **Requisitos**: Tarjeta SD, alimentar a 5V
@@ -19,7 +20,7 @@ Comparativa de hardware:
 
 **datasheet : (buscar!)**
 ***
-**Placa** : ESP-01
+**Placa** : ESP-01:
  Placa mini basada en el esp8266
 
  **Requisitos**: alimentar a 3.3
@@ -28,7 +29,7 @@ Comparativa de hardware:
 
  **Ventajas**: 
 
-  -precio(10€)
+  -precio(3-5€€)
 
  **Desventajas**:
 
@@ -37,7 +38,7 @@ Comparativa de hardware:
 **datasheet : (buscar!)**
 ***
 
-**Placa** : nodemcu
+**Placa** : nodemcu:
  Placa de desarrollo basada en el esp8266
 
  **Requisitos**: alimentar a 5
@@ -55,7 +56,7 @@ Comparativa de hardware:
 **datasheet : (buscar!)**
 ***
 
-**Placa** : ESP-01 + arduino nano
+**Placa** : ESP-01 + arduino nano:
  esp01 como puente wifi<-->serial y arduino nano para gestionar los i/o
 
  **Requisitos**: alimentar a 3.3
@@ -66,7 +67,7 @@ Comparativa de hardware:
 
   -Compatibilidad con arduino
 
-  -OTA volvando el firmware en el nano a traves del esp
+  -OTA volcando el firmware en el nano a traves del esp
 
   -El conjunto es mas barato que un nodemcu
 
