@@ -8,7 +8,9 @@ Módulo sin 'Firmware' : comandos AT
  (buscar tuto)
 ***
 -Programación con Arduino Ide:
- (buscar tuto)
+
+Tutorial: https://learn.adafruit.com/adafruit-huzzah-esp8266-breakout/using-arduino-ide
 ***
 -Programación con micro python:
- (buscar tuto)
+
+Tutorial: https://learn.adafruit.com/building-and-running-micropython-on-the-esp8266/overview
