@@ -73,7 +73,7 @@ Comparativa de hardware:
 
  **Desventajas**:
 
-  -
+  - El regulador de 3.3V de Arduino no sirve, hay que montar un regulador independiente para alimentarlo.
 
 **datasheet : (buscar!)**
 ***
