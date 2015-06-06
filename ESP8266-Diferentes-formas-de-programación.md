@@ -5,7 +5,19 @@ Módulo sin 'Firmware' : comandos AT
 (Buscar datasheet de referencia.)
 ***
 -Programación por scripts de lua:
+
+Setup:
+ Compilar SDK : https://github.com/pfalcon/esp-open-sdk
+
+ Compilar ultimo firmware : https://github.com/nodemcu/nodemcu-firmware/tree/master
+
+ Volcar el firm(multiplataforma) : http://www.whatimade.today/flashing-the-nodemcu-firmware-on-the-esp8266-linux-guide/
+
+
+Programacion:
  (buscar tuto)
+
+
 ***
 -Programación con Arduino Ide:
 
