@@ -1,10 +1,18 @@
 El ESP8266 puede llevar diferentes 'Firmwares' que nos permiten utilizar los módulos en diferentes lenguajes.
+
+Tras pruebas con los diferentes modos hemos elegido hacerlo a través de la integración con arduino IDE, por ser la mas asequible y adecuada para una correcta estructura de clases/métodos.
+
 ***
 ##Módulo sin 'Firmware' : comandos AT
 
  Cuando el modulo no tiene firmware se controla mediante comandos AT
 (Buscar datasheet de referencia.)
 ***
+##Programacion con el SDK original de expressif en C++
+###Inconvenientes:
+El sdk de expressif pago, queda descartada
+
+
 ##Programación por scripts de lua:
 
 ###Setup:
@@ -27,9 +35,10 @@ api de nodemcu : https://github.com/nodemcu/nodemcu-firmware/wiki/nodemcu_api_en
 
 ###Inconvenientes:
  -Muy poca memoria de programa disponible, y ademas el lenguaje es 'interpretado' con lo que necesita mas memoria. en cuanto acumulas unas pocas lineas de codigo da fallo de memoria.
+-Por la porpia naturaleza de los lenguajes de script es muy difícil evolucionar hacia código bien hecho(objetizacion/encapsulacion)
 
 ***
-##Programación con Arduino Ide:
+##Programación con Arduino Ide con C++:
 
 Tutorial: https://learn.adafruit.com/adafruit-huzzah-esp8266-breakout/using-arduino-ide
 
@@ -37,7 +46,7 @@ Tutorial: https://learn.adafruit.com/adafruit-huzzah-esp8266-breakout/using-ardu
   - Compatibilidad con las librerias de arduino que no dependan profundamente en cosas especificas de arduino (pe libreria Neopixel OK)
 
 ###Inconvenientes:
- - Inestabilidad debido a su reciente aparición.(la mitad de los ejemplos que vienen no funcionan)
+ - Inestabilidad debido a su reciente aparición.(Not anymore!)
 
 
 ***
