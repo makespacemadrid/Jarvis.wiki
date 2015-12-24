@@ -1,6 +1,6 @@
 El ESP8266 puede llevar diferentes 'Firmwares' que nos permiten utilizar los módulos en diferentes lenguajes.
 
-Tras pruebas con los diferentes modos hemos elegido hacerlo a través de la integración con arduino IDE, por ser la mas asequible y adecuada para una correcta estructura de clases/métodos.
+Tras pruebas con los diferentes modos **hemos elegido hacerlo a través de la integración con arduino IDE**, por ser la mas asequible y adecuada para una correcta estructura de clases/métodos.
 
 ***
 ##Módulo sin 'Firmware' : comandos AT
@@ -12,6 +12,7 @@ Tras pruebas con los diferentes modos hemos elegido hacerlo a través de la inte
 ###Inconvenientes:
 El sdk de expressif pago, queda descartada
 
+***
 
 ##Programación por scripts de lua:
 
