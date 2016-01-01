@@ -2,8 +2,8 @@
 
 NOTA: Estas instrucciones son de una primera prueba de instalación del entorno de desarrollo Jarvis en un Linux Ubuntu 64bit y se irán actualizando hasta conseguir un entorno de desarrollo que permita compilar y ejecutar todos los componentes (servidor y firmware)
 
-    -S.O.
-       * Partimos de una versión 14.04 de Ubuntu x64 recién instalada.
+-S.O.
+* Partimos de una versión 14.04 de Ubuntu x64 recién instalada.
 
     -Instalar git
         *  $ sudo apt-get install git
