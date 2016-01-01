@@ -37,6 +37,12 @@ Clonar repositorio a la máquina de desarrollo:
         $ sudo apt-get install build-essential
 
 
+* Instalar la librería necesaria para OpenGL ( es posible que ya esté instalada en el S.O. y solo haya que hacer un link a /usr/lib pero instalando todo el paquete nos evitamos tener que hacer más links a mano).
+
+
+        $ sudo apt-get install libgl1-mesa-dev
+
+
 **-Instalar y configurar Arduino**
 * Instalar Arduino 1.6.7 desde https://www.arduino.cc/download_handler.php?f=/arduino-1.6.7-linux64.tar.xz
 
