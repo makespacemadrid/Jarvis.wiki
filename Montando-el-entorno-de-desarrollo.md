@@ -6,7 +6,7 @@ NOTA: Estas instrucciones son de una primera prueba de instalación del entorno 
 * Partimos de una versión 14.04 de Ubuntu x64 recién instalada.
 
     -Instalar git
-        *  $ sudo apt-get install git
+    $ sudo apt-get install git
 
     * Clonar repositorio Jarvis a un repositorio en nuestra propia cuenta GitHub para obtener:
             https://github.com/usuario/Jarvis.git
