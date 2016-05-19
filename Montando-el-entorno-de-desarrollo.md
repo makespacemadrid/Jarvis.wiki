@@ -60,7 +60,12 @@ Clonar repositorio a la máquina de desarrollo:
           
     * Adafruit NeoPixel 1.0.4
 
+    * Adafruit unified sensor
+
     * DHT sensor library 1.2.3
+
+    * RTCLib
+
 
 * Desde el gestor de placas de Arduino IDE instalar soporte para ESP8266 2.0.0.
 
