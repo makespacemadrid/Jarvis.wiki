@@ -94,3 +94,41 @@ Comparativa de hardware:
 
 **datasheet : (buscar!)**
 ***
+
+**Placa** : Teensy 3.1/3.2
+
+ **Requisitos**: voltaje de funcionamiento 3.3v
+
+ **I/O**: (mirar datasheet)
+	- 34 pines digitales de E/S.
+	- 21 pines de entrada analógica
+	- 1 pin de salida analógica real.
+	- 1 puerto usb
+	- 3 puertos serie (2 con FIFO),
+	- 1 puerto SPI
+	- 1 puerto CAN BUS
+	- 2 puertos I2C
+	- 1 puerto I2S audio. 
+
+ **Ventajas**: 
+
+	- Compatible con Arduino IDE tras instalar Teeensyduino
+	- Tamaño reducido
+	- Tolera 5v de entrada en los pines digitales.
+	- Incorpora RTC, solo necesita cristal de cuarzo externo y bateria de 3v
+	- Incorpora procesador de 32bits ARM Cortex M4 el cual puede funcionar hasta 120Mhz (haciendo overclock).
+	- 64 kb de SRAM y 256kb de FLASH.
+	- Tiene un DAC de 12bit para salida analógica real.
+	- Incorpora controlador DMA con 16 canales
+	- Disponibles bibliotecas software para realizar calculos aprovechando las capacidades DSP del procesador (p.e. procesado digital de audio).
+	- Compatibilidad con un gran número de bibliotecas de Arduino.
+
+ **Desventajas**:
+	- Voltaje de funcionamiento de 3.3v
+	- Necesita programación a bajo nivel para aprovechar todo su potencial, aunque en la actualidad van apareciendo librerias que aprovechan sus capacidades
+	( OctoWS2811, Arduino SD library, Optimized ILI9341 TFT Library, Teensy Audio Library, ...).
+	-
+
+**datasheet : **
+https://www.pjrc.com/teensy/K20P64M72SF1RM.pdf
+***
